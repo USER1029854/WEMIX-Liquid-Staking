@@ -1,0 +1,63 @@
+{
+ "pinned": {
+  "chainId": 1111,
+  "block": 121821154,
+  "ts": 1788054937,
+  "rpc": "https://api.wemix.com",
+  "utc": "2026-08-30T01:55:37Z"
+ },
+ "claims": {
+  "C1_stwemix_proxy_impl_admin": [
+   "bytecode/stwemix_proxy_0x9B377bd7Db130E8bD2f3641E0E161cB613DA93De.hex",
+   "evidence/interfaces_evmole.txt"
+  ],
+  "C1_decompiled": [
+   "decomp/stwemix_impl/stwemix-decompiled.sol",
+   "decomp/stwemix_impl/stwemix-abi.json"
+  ],
+  "C3_staking_decompiled": [
+   "decomp/staking_impl/staking-decompiled.sol",
+   "decomp/staking_impl_v2/staking2-decompiled.sol"
+  ],
+  "single_minter_slot252": [
+   "evidence/interfaces_evmole.txt"
+  ],
+  "conservation_over_backed": [
+   "evidence/PINNED.txt"
+  ],
+  "pool_scan_34pools": [
+   "evidence/pool_scan.json",
+   "evidence/pools.txt"
+  ],
+  "selectors_resolved": [
+   "evidence/selector_names.json"
+  ],
+  "guards_priced": [
+   "ledger/guards.md"
+  ],
+  "registers": [
+   "ledger/registers.md"
+  ],
+  "findings": [
+   "findings.md"
+  ],
+  "report": [
+   "REPORT.md"
+  ],
+  "commands": [
+   "commands.sh"
+  ]
+ },
+ "tags": {
+  "deployment": [
+   "bytecode/*.hex (cast code @pin)",
+   "decomp/**/*.sol (heimdall of runtime)",
+   "fork execution results (in commands.sh output)",
+   "live cast reads @pin"
+  ],
+  "reference": [
+   "evidence/defillama_wemix_ls.json",
+   "evidence/adapter_wemix_ls.js (DefiLlama adapter \u2014 used only to derive token addr, confirmed on-chain)"
+  ]
+ }
+}
