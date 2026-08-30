@@ -1,0 +1,8 @@
+chain=WEMIX
+chainId=1111
+rpc=https://api.wemix.com
+pinned_block=121821154
+pinned_block_head_at_pin=121821184
+pinned_timestamp=1788054937
+pinned_time_utc=Sun Aug 30 01:55:37 UTC 2026
+read_at_utc=2026-08-30T01:56:09Z

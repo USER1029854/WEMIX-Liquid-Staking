@@ -1,0 +1,125 @@
+
+===== staking_impl (37266 bytes) =====
+functions: 61
+  03ba14bc  nonpayable    args(address,uint256,address,address,bool,bool,address,address,uint256,uint256)
+  06aa67f9  payable       args(uint256,address)
+  081e3eda  view          args()
+  0ad58d2f  nonpayable    args(uint256,uint256,address)
+  0d37afb6  view          args(uint256,address)
+  1069f3b5  view          args(uint256,address)
+  10a4f05e  view          args(uint256,address)
+  126082cf  view          args()
+  1a740e52  view          args()
+  2540d52e  view          args()
+  2f380b35  view          args(uint256)
+  3625bb2d  view          args()
+  3b366f13  view          args(uint256,uint256,uint256)
+  3bfae9fe  view          args()
+  3c49b527  nonpayable    args(uint256)
+  4023a640  payable       args(uint256,address)
+  51eb05a6  nonpayable    args(uint256)
+  54fd4d50  view          args()
+  57a5b58c  nonpayable    args(uint256[])
+  57ae1cec  view          args()
+  5aa6e675  view          args()
+  6365530e  nonpayable    args(uint256,address)
+  6366ebe3  payable       args(uint256,uint256,address,bool,bool)
+  715018a6  nonpayable    args()
+  7af01d47  view          args(uint256)
+  7b103999  view          args()
+  7d3824d9  nonpayable    args(uint256,address)
+  83453945  view          args()
+  853828b6  nonpayable    args()
+  853a65f9  view          args()
+  8a42cef3  view          args()
+  8da5cb5b  view          args()
+  8e478cab  view          args(address)
+  90263e42  nonpayable    args(uint256)
+  95a12a77  nonpayable    args(uint256)
+  979d25a2  view          args(uint256)
+  98969e82  view          args(uint256,address)
+  9e064993  nonpayable    args(uint256)
+  a38dcbd0  nonpayable    args(uint256)
+  a5b77325  nonpayable    args(uint256)
+  a83207df  nonpayable    args(uint256)
+  a91ee0dc  nonpayable    args(address)
+  aef92d66  view          args(uint256,address)
+  b0d50e01  nonpayable    args(uint256,uint256)
+  b2eafd57  view          args(uint256)
+  ba3b50a6  nonpayable    args(uint256,uint256)
+  bbc26113  view          args(address)
+  c350a1b5  nonpayable    args(address,uint256,address)
+  c5c91c6a  nonpayable    args(uint256,uint256,uint256,address,bool,bool)
+  c7c48a85  view          args(uint256,address)
+  d2ecf943  view          args(uint256)
+  d6597557  nonpayable    args(uint256,address)
+  d8466121  nonpayable    args(uint256,address)
+  ddd5e1b2  nonpayable    args(uint256,address)
+  e0dd7d49  nonpayable    args(uint256)
+  e4e09818  nonpayable    args(uint256,uint256,uint256,address,bool,bool)
+  e57abbab  nonpayable    args(address)
+  e63a391f  view          args()
+  f2fde38b  nonpayable    args(address)
+  f395125c  view          args()
+  f70e663d  nonpayable    args(uint256)
+storage records: 24
+  slot=0000000000000000000000000000000000000000000000000000000000000000 off=0 type=uint8 r=['c350a1b5'] w=['c350a1b5']
+  slot=0000000000000000000000000000000000000000000000000000000000000000 off=1 type=bool r=['c350a1b5'] w=['c350a1b5']
+  slot=0000000000000000000000000000000000000000000000000000000000000033 off=0 type=address r=['03ba14bc', '715018a6', '8da5cb5b', '90263e42', 'a38dcbd0', 'a83207df', 'a91ee0dc', 'b0d50e01', 'e57abbab', 'f2fde38b', 'f70e663d'] w=['715018a6', 'c350a1b5', 'f2fde38b']
+  slot=0000000000000000000000000000000000000000000000000000000000000065 off=0 type=uint256 r=['06aa67f9', '0ad58d2f', '3c49b527', '4023a640', '6366ebe3', '853828b6', '95a12a77', 'c5c91c6a', 'd8466121', 'ddd5e1b2', 'e4e09818'] w=['06aa67f9', '0ad58d2f', '3c49b527', '4023a640', '6366ebe3', '853828b6', '95a12a77', 'c350a1b5', 'c5c91c6a', 'd8466121', 'ddd5e1b2', 'e4e09818']
+  slot=0000000000000000000000000000000000000000000000000000000000000097 off=0 type=uint256 r=['54fd4d50'] w=['c350a1b5']
+  slot=0000000000000000000000000000000000000000000000000000000000000098 off=0 type=mapping(uint256 => string) r=['03ba14bc', '06aa67f9', '0ad58d2f', '0d37afb6', '1069f3b5', '2f380b35', '3c49b527', '4023a640', '51eb05a6', '57a5b58c', '6365530e', '6366ebe3', '7d3824d9', '853828b6', '95a12a77', '98969e82', '9e064993', 'a38dcbd0', 'a5b77325', 'aef92d66', 'ba3b50a6', 'c5c91c6a', 'd6597557', 'd8466121', 'ddd5e1b2', 'e0dd7d49', 'e4e09818'] w=['0ad58d2f', '3c49b527', '51eb05a6', '57a5b58c', '6365530e', '853828b6', '95a12a77', 'a38dcbd0', 'a5b77325', 'b0d50e01', 'd6597557', 'ddd5e1b2', 'e0dd7d49', 'e4e09818']
+  slot=0000000000000000000000000000000000000000000000000000000000000099 off=0 type=uint256 r=['081e3eda'] w=['a38dcbd0']
+  slot=000000000000000000000000000000000000000000000000000000000000009a off=0 type=mapping(uint256 => address) r=['03ba14bc', '0ad58d2f', '0d37afb6', '3c49b527', '51eb05a6', '57a5b58c', '6366ebe3', '853828b6', '95a12a77', '98969e82', 'a38dcbd0', 'a5b77325', 'aef92d66', 'b2eafd57', 'ba3b50a6', 'c5c91c6a', 'd6597557', 'd8466121', 'ddd5e1b2', 'e4e09818'] w=['03ba14bc', 'a38dcbd0']
+  slot=000000000000000000000000000000000000000000000000000000000000009b off=0 type=uint256 r=[] w=['03ba14bc', 'a38dcbd0']
+  slot=000000000000000000000000000000000000000000000000000000000000009c off=0 type=mapping(uint256 => mapping(address => bool)) r=['06aa67f9', '0d37afb6', '1069f3b5', '3c49b527', '4023a640', '6366ebe3', '98969e82', 'aef92d66', 'c7c48a85', 'd8466121', 'e4e09818'] w=['3c49b527']
+  slot=000000000000000000000000000000000000000000000000000000000000009d off=0 type=mapping(uint256 => mapping(address => uint256)) r=['06aa67f9', '0d37afb6', '10a4f05e', '3c49b527', '4023a640', '6366ebe3', '98969e82', 'aef92d66', 'c7c48a85', 'ddd5e1b2', 'e4e09818'] w=[]
+  slot=000000000000000000000000000000000000000000000000000000000000009e off=0 type=uint256 r=['1a740e52', 'a83207df', 'c7c48a85'] w=['a83207df', 'c350a1b5']
+  slot=000000000000000000000000000000000000000000000000000000000000009f off=0 type=address r=['5aa6e675'] w=[]
+  slot=00000000000000000000000000000000000000000000000000000000000000a0 off=0 type=address r=['3625bb2d'] w=[]
+  slot=00000000000000000000000000000000000000000000000000000000000000a1 off=0 type=address r=['0ad58d2f', '83453945', '853828b6', '95a12a77', 'c5c91c6a', 'e57abbab'] w=['e57abbab']
+  slot=00000000000000000000000000000000000000000000000000000000000000a2 off=0 type=mapping(address => uint256) r=['06aa67f9', '4023a640', '6365530e', '6366ebe3', '7d3824d9', '9e064993', 'a38dcbd0', 'a5b77325', 'ba3b50a6', 'bbc26113', 'd6597557', 'e0dd7d49', 'e4e09818'] w=['a38dcbd0']
+  slot=00000000000000000000000000000000000000000000000000000000000000a3 off=0 type=mapping(uint256 => uint256) r=['7af01d47', 'd2ecf943'] w=['a5b77325', 'ba3b50a6']
+  slot=00000000000000000000000000000000000000000000000000000000000000a4 off=0 type=uint256 r=['57ae1cec', '8a42cef3', 'aef92d66', 'f70e663d'] w=['f70e663d']
+  slot=00000000000000000000000000000000000000000000000000000000000000a5 off=0 type=address r=['853a65f9'] w=['c350a1b5']
+  slot=00000000000000000000000000000000000000000000000000000000000000a6 off=0 type=uint256 r=['3bfae9fe', '90263e42', 'ba3b50a6'] w=['90263e42', 'c350a1b5']
+  slot=00000000000000000000000000000000000000000000000000000000000000a7 off=0 type=mapping(address => bool) r=['03ba14bc', '8e478cab'] w=['03ba14bc', 'a38dcbd0']
+  slot=00000000000000000000000000000000000000000000000000000000000000a8 off=0 type=mapping(uint256 => uint256) r=['979d25a2'] w=[]
+  slot=00000000000000000000000000000000000000000000000000000000000000a9 off=0 type=address r=['03ba14bc', '06aa67f9', '4023a640', '6366ebe3', '7b103999', 'c5c91c6a', 'd8466121', 'e4e09818'] w=['a91ee0dc', 'c350a1b5']
+  slot=00000000000000000000000000000000000000000000000000000000000000aa off=0 type=mapping(uint256 => bool) r=['06aa67f9', '3c49b527', '4023a640', '6366ebe3', '853828b6', '95a12a77', 'c5c91c6a', 'd8466121', 'ddd5e1b2'] w=['a38dcbd0']
+
+===== stwemix_impl (13189 bytes) =====
+functions: 45
+  06fdde03  view          args()
+  095ea7b3  nonpayable    args(address,uint256)
+  0997e557  view          args(uint256)
+  0f41e0d2  view          args()
+  18160ddd  view          args()
+  1d62ebd9  view          args(address)
+  1f72bfb3  view          args(uint256)
+  2224fc57  view          args()
+  23b872dd  nonpayable    args(address,address,uint256)
+  313ce567  view          args()
+  39509351  nonpayable    args(address,uint256)
+  3f4ba83a  nonpayable    args()
+  4cf088d9  view          args()
+  54fd4d50  view          args()
+  5c961a33  view          args()
+  5c975abb  view          args()
+  5d788718  view          args()
+  61d027b3  view          args()
+  6a867e7f  nonpayable    args(address,uint256)
+  70a08231  view          args(address)
+  715018a6  nonpayable    args()
+  74899a7e  payable       args(uint256)
+  75d9b074  view          args()
+  7ca38cb8  nonpayable    args(uint256)
+  827962f9  view          args(uint256)
+  8456cb59  nonpayable    args()
+  8da5cb5b  view          args()
+  95d89b41  view          args()
+  a457c2d7  nonpayable    args(address,uint256)
+  a9059cbb  nonpayable    args(address,uint256)
+  aa6a6ffc  view          args()
+  b291809c  nonpayable    args(uint256)
+  b977d575  view          args()
